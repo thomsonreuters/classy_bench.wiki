@@ -61,3 +61,9 @@ Using the [AWS Sagemaker definition](https://docs.aws.amazon.com/sagemaker/lates
     "Name": "val:microf1", "Regex": "eval_micro_f1': (.*?),",
 }
 ```
+
+## Examples
+
+See the [default_config.json](https://github.com/thomsonreuters/classy_bench/blob/main/src/classy_bench/default_config.json) for a full benchmark config example.
+
+For a more detailed description of all the parameters available in each built-in pipeline type, please see (Pipeline Types).
