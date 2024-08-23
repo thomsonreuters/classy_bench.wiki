@@ -19,7 +19,7 @@ For each pipeline, the following keys should be present:
 - `s3_input_data_uri`: (Optional) The S3 URI of the location of the input data (i.e. train.csv, dev.csv, test.csv).
 - `s3_model_uri`: (Optional) The S3 URI of the location to save the model artifacts.
 - `pipeline_type`: Which supported pipeline to use. If `custom_code_location` is provided, this shouldn't be used. Supported pipeline types are: "`biencoder`", "`bm25`", "`class_tfidf`", "`crossencoder`", "`doc_tfidf`", "`roberta`", "`t5`"
-- `custom_code_location`: (Optional) The path to the custom code to use for the pipeline. See Custom Config from more info
+- `custom_code_location`: (Optional) The path to the custom code to use for the pipeline. See [Custom Pipeline](https://github.com/thomsonreuters/classy_bench/wiki/Custom-Pipeline) from more info
 - `preprocessing`: The configuration for the preprocessing step. See [Processing Config](#processing-config) for more details.
 - `training`: The configuration for the training step. See [Training Config](#training-config) for more details.
 - `evaluation`: The configuration for the evaluation step. See [Processing Config](#processing-config) for more details.
