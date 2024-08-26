@@ -16,6 +16,23 @@ After you have the 3 scripts, you must create a `requirements.txt` with the extr
 
 Finally, add the 3 scripts and the requirement file in the same local directory.
 
+
+## Evaluation script output metrics files
+
+When we report the benchmark result, we read the metrics files that the pipelines create. Therefore, your evaluation script must create at least one metric file. You can create also multiple metric files if you for example want to use different parameters in your metrics calculation.
+
+The metric file should have a certain format. It must be a csv-file with the columns `precision,recall,f1-score` and at least 3 rows with this index: `micro avg, macro avg, weighted avg`.
+
+For example, this is a valid metrics file:
+
+```text
+,precision,recall,f1-score
+micro avg,0.1,0.2,0.3
+macro avg,0.3,0.4,0.5
+weighted avg,0.5,0.6,0.7
+samples avg,0.12,0.12,0.12
+```
+
 # Custom Pipeline Configs
 
 Once you have the scripts and requirements ready, you have to add your pipeline to the config. You need to make sure to add `custom_code_location` to flag the pipeline as "custom" so that the built-in scripts are not invoked.
